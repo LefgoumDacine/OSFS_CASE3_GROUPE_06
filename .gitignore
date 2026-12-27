@@ -1,0 +1,23 @@
+
+# Fichier interne : ne jamais publier
+INTERNAL_NOTE.txt
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Environnement Python
+.venv/
+venv/
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système Windows et macOS
+Thumbs.db
+.DS_Store
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
