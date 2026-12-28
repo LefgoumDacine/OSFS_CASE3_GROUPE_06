@@ -58,7 +58,14 @@ Concernant la viabilité cellulaire, les cellules vivantes ont été identifiée
 
 
  Dans ce projet,nous avons essayé de respecter les principes FAIR afin d'améliorer l'organisation,la transparence et la reproductibilité de notre travail scientifique
+
 -Findable(facile à trouver) organisation des fichiers sur GitHub
 -Accessible(facile à consulter) partage du dépôt et accès aux fichiers
 -Interoperable(compatible avec différents outils) utilisation du format CSV et de Python
 -Reusable(facile à réutiliser) documentation des méthodes et notbook
+## References
+ -Fiji/ImageJ documentation: https://imagej.net/software/
+- Jupyter documentation: https://docs.jupyter.org/
+- Git documentation: https://git-scm.com/doc
+- FAIR Principles: https://www.go-fair.org/fair-principles/
+
