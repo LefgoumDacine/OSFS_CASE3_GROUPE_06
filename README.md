@@ -1,3 +1,4 @@
+
 introduction:
 Le cancer coloréctal est une maladie très fréquente dans nos jours, elle touche les cellules du côlon et du rectum.
 Pour identifier et comprendre la maladie et aussi étudier les effets d'un traitement il faut utiliser certains marqueurs biologiques,dans cette étude on trouve EpCAM(epithelial cell adhesion molecule) qui est une protéine de surface de nombreuses cellules épithéliales et souvent étudiées dans le cancer. 
